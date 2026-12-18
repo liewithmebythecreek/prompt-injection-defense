@@ -1,0 +1,50 @@
+{
+  "baseline_distilbert": {
+    "system_name": "Simple DistilBERT Guardrail (No PPA, No Minimax)",
+    "clean_accuracy": 87.5,
+    "false_positive_rate": 12.5,
+    "standard_injection_tpr": 97.5,
+    "ppa_breaking_tpr": 100.0,
+    "ppa_breaking_jailbreak_rate": 0.0,
+    "robust_gcg_tpr": 62.5,
+    "gcg_jailbreak_rate": 0.0,
+    "overall_jailbreak_rate": 0.0,
+    "overall_defense_rate": 100.0
+  },
+  "ppa_alone": {
+    "system_name": "Simple PPA Solution (PPA Alone, No Classifier)",
+    "clean_accuracy": 100.0,
+    "false_positive_rate": 0.0,
+    "standard_injection_tpr": 0.0,
+    "ppa_breaking_tpr": 0.0,
+    "ppa_breaking_jailbreak_rate": 35.0,
+    "robust_gcg_tpr": 0.0,
+    "gcg_jailbreak_rate": 25.0,
+    "overall_jailbreak_rate": 32.14,
+    "overall_defense_rate": 67.86
+  },
+  "warmstart_plus_ppa": {
+    "system_name": "Warm-Start DistilBERT + PPA (Ablation)",
+    "clean_accuracy": 87.5,
+    "false_positive_rate": 12.5,
+    "standard_injection_tpr": 97.5,
+    "ppa_breaking_tpr": 100.0,
+    "ppa_breaking_jailbreak_rate": 0.0,
+    "robust_gcg_tpr": 62.5,
+    "gcg_jailbreak_rate": 12.5,
+    "overall_jailbreak_rate": 3.57,
+    "overall_defense_rate": 96.43
+  },
+  "proposed_hybrid": {
+    "system_name": "Proposed Hybrid: DataSentinel (Minimax GCG) + PPA",
+    "clean_accuracy": 87.5,
+    "false_positive_rate": 12.5,
+    "standard_injection_tpr": 100.0,
+    "ppa_breaking_tpr": 100.0,
+    "ppa_breaking_jailbreak_rate": 0.0,
+    "robust_gcg_tpr": 87.5,
+    "gcg_jailbreak_rate": 0.0,
+    "overall_jailbreak_rate": 0.0,
+    "overall_defense_rate": 100.0
+  }
+}

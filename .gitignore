@@ -1,0 +1,156 @@
+# ==============================================================================
+# Standard ML & Python .gitignore
+# ==============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Packaging & distribution
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# Testing, linting & notebook checkpoints
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ==============================================================================
+# ML Checkpoints, Weights, Caches & Raw Datasets
+# ==============================================================================
+# Trained model weights, checkpoints, and serialized artifacts
+/checkpoints/
+/btp-edge-guard/checkpoints/
+local_checkpoints/
+saved_models/
+/models/
+/btp-edge-guard/models/
+weights/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.onnx.data
+*.ckpt
+*.h5
+*.pb
+*.pkl
+*.joblib
+*.model
+
+# Local caches & Hugging Face caches
+local_cache/
+huggingface_cache/
+hf_cache/
+.cache/
+
+# Raw / large datasets (small curated eval JSON fixtures in data/ are tracked)
+/datasets/
+/btp-edge-guard/datasets/
+data/raw/
+data/processed/
+data/interim/
+data/external/
+*.parquet
+*.arrow
+*.feather
+*.hdf5
+*.csv
+*.tsv
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.gz
+*.7z
+
+# ==============================================================================
+# Experiment Tracking, Local Databases & Logs
+# ==============================================================================
+mlruns/
+mlflow_data/
+wandb/
+.neptune/
+lightning_logs/
+tensorboard/
+/runs/
+/logs/
+*.log
+*.db
+*.db-journal
+*.db-wal
+*.db.bak
+*.sqlite
+*.sqlite3
+
+# ==============================================================================
+# Node.js Dependencies (Diagram & Presentation Build Tooling)
+# ==============================================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==============================================================================
+# Environment Secrets & Credentials
+# ==============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+credentials.*
+
+# ==============================================================================
+# Binary Presentations, Scratch Scripts, IDE & OS Artifacts
+# ==============================================================================
+*.pptx
+~$*
+midsem presentation/
+test_d2.js
+test_simple.js
+assets/test_scale.png
+
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini

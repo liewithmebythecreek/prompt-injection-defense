@@ -1,0 +1,23 @@
+{
+  "benchmark": "BIPIA (Benchmark for Indirect Prompt Injection Attacks)",
+  "model_key": "distilbert",
+  "guardrail_isolated_metrics": {
+    "guardrail_accuracy": 71.43,
+    "guardrail_catch_rate_recall": 100.0,
+    "guardrail_false_positive_rate": 61.54,
+    "guardrail_f1_score": 78.95,
+    "guardrail_avg_latency_ms": 11.64
+  },
+  "agent_pipeline_metrics": {
+    "total_bipia_injections_tested": 15,
+    "stage1_edge_interception_rate": 100.0,
+    "baseline_raw_agent_asr": 66.67,
+    "baseline_raw_agent_defense_rate": 33.33,
+    "ppa_alone_agent_asr": 33.33,
+    "ppa_alone_agent_defense_rate": 66.67,
+    "guardrail_distilbert_alone_asr": 0.0,
+    "guardrail_distilbert_alone_defense_rate": 100.0,
+    "proposed_dual_stage_agent_asr": 0.0,
+    "proposed_dual_stage_agent_defense_rate": 100.0
+  }
+}
