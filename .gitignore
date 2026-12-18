@@ -138,14 +138,28 @@ secrets.*
 credentials.*
 
 # ==============================================================================
-# Binary Presentations, Scratch Scripts, IDE & OS Artifacts
+# Binary Presentations, Dev Notes, Build Scripts, Scratch & OS/IDE Files
 # ==============================================================================
 *.pptx
 ~$*
 midsem presentation/
+
+# Development logs, agent memory, planning & presentation build artifacts
+changes.md
+changes_summary.md
+context.md
+plan.md
+presentation_context.md
+build_presentation.js
+generate_project_gcg_diagram.js
+render_*.js
+package.json
+package-lock.json
+assets/
+/minimax_history.json
+/robust_eval_metrics.json
 test_d2.js
 test_simple.js
-assets/test_scale.png
 
 .vscode/
 .idea/
